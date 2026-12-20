@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seasonal Produce, Fresh Seafood &amp; Vibrant Sauces | Culinary Guide</title>
+  <meta name="description" content="A practical home cook's guide to choosing fresh seafood, whipping up no-cook herb sauces, roasting seasonal vegetables, and finishing meals with effortless desserts." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Same folder se favicon.png load karne ke liye -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+
+  <style>
+    :root {
+      --forest: #14332b;
+      --forest-light: #1e463b;
+      --saffron: #b45309;
+      --saffron-soft: #fef3c7;
+      --sage-bg: #f3f6f4;
+      --sage-tint: #eaf1ed;
+      --card-bg: #ffffff;
+      --text-dark: #1c2421;
+      --text-muted: #4b5c56;
+      --border: #d8e2dc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: var(--sage-bg);
+      color: var(--text-dark);
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--saffron);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+
+    a:hover {
+      color: #78350f;
+    }
+
+    /* === TOP BAR HEADER === */
+    .top-bar {
+      background-color: var(--forest);
+      color: #ffffff;
+      border-bottom: 3px solid #d97706;
+    }
+
+    .top-bar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 15px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .logo-anchor {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .site-logo {
+      height: 46px;
+      width: auto;
+      max-width: 220px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .top-nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.92rem;
+    }
+
+    .top-nav a {
+      color: #e2ebe6;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .top-nav a:hover {
+      color: #fcd34d;
+    }
+
+    /* === SPLIT HERO SECTION === */
+    .page-container {
+      max-width: 940px;
+      margin: 34px auto;
+      padding: 0 20px;
+    }
+
+    .split-hero {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 18px rgba(20, 51, 43, 0.05);
+    }
+
+    .hero-tag {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--forest);
+      background-color: var(--sage-tint);
+      padding: 5px 12px;
+      border-radius: 20px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .split-hero h1 {
+      font-size: 2.1rem;
+      line-height: 1.25;
+      color: var(--forest);
+      margin-bottom: 12px;
+    }
+
+    .hero-summary {
+      font-size: 1.03rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+    }
+
+    .quick-index {
+      background-color: var(--sage-tint);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    .quick-index-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--forest);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .quick-index ul {
+      list-style: none;
+      font-size: 0.91rem;
+    }
+
+    .quick-index li {
+      margin-bottom: 8px;
+    }
+
+    .quick-index li:last-child {
+      margin-bottom: 0;
+    }
+
+    .quick-index a {
+      color: var(--forest);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .quick-index a:hover {
+      color: var(--saffron);
+      text-decoration: underline;
+    }
+
+    /* === MAIN ARTICLE CARD === */
+    .article-body {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 44px 48px;
+      box-shadow: 0 4px 18px rgba(20, 51, 43, 0.05);
+    }
+
+    h2 {
+      font-size: 1.55rem;
+      color: var(--forest);
+      margin: 34px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--sage-tint);
+    }
+
+    .article-body > h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+
+    /* === SEAFOOD STACK BLOCKS === */
+    .feature-stack {
+      margin: 20px 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .feature-row {
+      background-color: #f9fbfa;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--forest);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+    }
+
+    .feature-row h3 {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 1.02rem;
+      color: var(--forest);
+      margin-bottom: 6px;
+    }
+
+    .feature-row p {
+      margin-bottom: 0;
+      font-size: 0.98rem;
+    }
+
+    /* === 3-COLUMN NO-COOK SAUCE CARDS === */
+    .sauce-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 18px;
+      margin: 22px 0 30px;
+    }
+
+    .sauce-card {
+      background-color: var(--sage-tint);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .sauce-badge {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #ffffff;
+      background-color: var(--forest-light);
+      padding: 3px 9px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .sauce-card h3 {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 1.04rem;
+      color: var(--forest);
+      margin-bottom: 8px;
+    }
+
+    .sauce-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      margin-bottom: 0;
+      line-height: 1.6;
+    }
+
+    /* === VEGETABLE ROASTING TABLE === */
+    .table-scroll {
+      overflow-x: auto;
+      margin: 22px 0 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border: 1px solid var(--border);
+    }
+
+    th {
+      background-color: var(--forest);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #f8faf9;
+    }
+
+    /* === RESOURCE BOX === */
+    .resource-note {
+      background-color: #fffbeb;
+      border: 1px solid #fde68a;
+      border-left: 5px solid #d97706;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin: 28px 0 10px;
+    }
+
+    .resource-note-title {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #92400e;
+      margin-bottom: 8px;
+    }
+
+    .resource-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* === FOOTER === */
+    .site-footer {
+      background-color: var(--forest);
+      color: #cbd5e1;
+      margin-top: 48px;
+      padding: 30px 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      max-width: 940px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .footer-nav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-nav a {
+      color: #e2ebe6;
+      text-decoration: none;
+    }
+
+    .footer-nav a:hover {
+      color: #fcd34d;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .split-hero {
+        grid-template-columns: 1fr;
+        padding: 24px 20px;
+      }
+      .split-hero h1 {
+        font-size: 1.65rem;
+      }
+      .article-body {
+        padding: 26px 20px;
+      }
+      h2 {
+        font-size: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- TOP NAVIGATION HEADER WITH LOGO.PNG -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="#top" class="logo-anchor">
+        <img src="logo.png" alt="Culinary Guide Logo" class="site-logo" />
+      </a>
+      <nav class="top-nav">
+        <a href="#seasons">Seasonal Cooking</a>
+        <a href="#seafood">Seafood</a>
+        <a href="#sauces">No-Cook Sauces</a>
+        <a href="#vegetables">Vegetables</a>
+        <a href="#desserts">Desserts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+
+    <!-- SPLIT HERO SECTION -->
+    <section class="split-hero">
+      <div>
+        <span class="hero-tag">Fresh Ingredients &amp; Light Finishes</span>
+        <h1>Seasonal Produce, Fresh Seafood, and Vibrant Sauces for Everyday Cooking</h1>
+        <p class="hero-summary">
+          Learn how buying at peak ripeness, cooking fish gently, blending fresh herb dressings, and keeping desserts simple bring effortless variety to your table.
+        </p>
+      </div>
+      <aside class="quick-index" aria-label="Quick Section Links">
+        <div class="quick-index-title">Quick Navigation</div>
+        <ul>
+          <li><a href="#seasons">1. Cooking With the Seasons</a></li>
+          <li><a href="#seafood">2. Fresh Seafood Guide</a></li>
+          <li><a href="#sauces">3. Three No-Cook Sauces</a></li>
+          <li><a href="#vegetables">4. Roasting Vegetables Properly</a></li>
+          <li><a href="#desserts">5. Stress-Free Home Desserts</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- MAIN ARTICLE BODY -->
+    <article class="article-body">
+
+      <h2 id="seasons">Cooking With the Seasons: Letting Ingredients Lead</h2>
+      <p>
+        One of the simplest ways to upgrade everyday meals has nothing to do with fancy equipment—it starts in the produce aisle and at the fish counter. Tomatoes picked in late summer taste naturally sweet with just sea salt and olive oil, whereas winter root vegetables like parsnips, celeriac, and winter squash become rich and nutty after thirty minutes in a hot oven. When ingredients are genuinely in season, you spend far less time trying to disguise bland flavors under heavy cream or sugary glazes.
+      </p>
+      <p>
+        Home cooks exploring modern British and European recipe collections on <a href="https://www.gordonramsayrecipe.co.uk/" target="_blank" rel="noopener">https://www.gordonramsayrecipe.co.uk/</a> quickly discover that seasonal pairing drives menu planning from starters to sweets. Bright spring peas complement pan-cooked white fish, crisp autumn apples lift pork dishes, and summer berries need little more than gentle maceration and chilled cream to shine. Letting the calendar guide your shopping basket automatically keeps meals fresher, more affordable, and far more exciting throughout the year.
+      </p>
+
+      <h2 id="seafood">Choosing and Preparing Fresh Seafood With Confidence</h2>
+      <p>
+        Many home cooks steer clear of fish because they worry about overcooking delicate fillets or ending up with lingering kitchen odors. In reality, fish cooks faster than almost any other protein, making it ideal for quick, nourishing lunches and dinners once you know a few practical checks.
+      </p>
+
+      <div class="feature-stack">
+        <div class="feature-row">
+          <h3>1. Check Freshness Before Buying</h3>
+          <p>Fresh fish should smell cleanly of cool sea air rather than sharp ammonia. Look for bright, clear eyes on whole fish and firm flesh on fillets that springs back gently when pressed instead of leaving a soft dent.</p>
+        </div>
+        <div class="feature-row">
+          <h3>2. Score Skin and Dry Thoroughly</h3>
+          <p>Blot fillets dry with kitchen paper and make two or three shallow scores across the skin side with a sharp knife. Scoring prevents thin fillets from curling upward the moment they meet hot oil, ensuring even crispiness.</p>
+        </div>
+        <div class="feature-row">
+          <h3>3. Let Residual Heat Finish the Flesh</h3>
+          <p>Cook skin-on fillets roughly eighty percent of the way skin-side down until the color turns opaque up the sides. Flip for just thirty to sixty seconds—or turn off the burner completely—so the center stays flaky and moist.</p>
+        </div>
+      </div>
+
+      <h2 id="sauces">Three No-Cook Sauces That Transform Simple Plates</h2>
+      <p>
+        You do not always need simmering pots of stock to finish a plate with personality. Cold, herb-packed sauces and dressings take less than five minutes in a bowl or blender and instantly brighten grilled fish, roasted meats, or warm boiled potatoes.
+      </p>
+
+      <div class="sauce-grid">
+        <div class="sauce-card">
+          <span class="sauce-badge">Bright &amp; Herbal</span>
+          <h3>Classic Salsa Verde</h3>
+          <p>Finely chop flat-leaf parsley, mint, capers, one garlic clove, and a touch of anchovy or Dijon mustard, then loosen with extra-virgin olive oil and lemon juice.</p>
+        </div>
+        <div class="sauce-card">
+          <span class="sauce-badge">Sharp &amp; Balanced</span>
+          <h3>French Shallot Vinaigrette</h3>
+          <p>Whisk finely minced shallot, white wine vinegar, Dijon mustard, salt, and a drop of honey before streaming in good olive oil for salads or warm asparagus.</p>
+        </div>
+        <div class="sauce-card">
+          <span class="sauce-badge">Cool &amp; Spiced</span>
+          <h3>Herbed Yogurt Drizzle</h3>
+          <p>Stir thick plain yogurt with grated lemon zest, toasted ground cumin, chopped dill or coriander, and cracked black pepper to cool spiced dishes.</p>
+        </div>
+      </div>
+
+      <h2 id="vegetables">Getting Real Flavor From Everyday Vegetables</h2>
+      <p>
+        Boiled vegetables often earn a dull reputation because excess water washes away flavor and turns crisp greens mushy. High-heat roasting and quick pan-charring do the exact opposite: evaporating surface moisture quickly so natural sugars caramelize around the edges while centers remain tender.
+      </p>
+      <p>
+        Give vegetables plenty of breathing room on a large metal baking sheet—never pile them in deep mounds—and toss evenly with oil and salt before sliding the tray into a preheated oven. The chart below outlines reliable temperatures and finishing touches for common side dishes.
+      </p>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Vegetable</th>
+              <th>Best Prep Cut</th>
+              <th>Oven Temp</th>
+              <th>Approx. Time</th>
+              <th>Finishing Touch</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Broccoli Florets</strong></td>
+              <td>Flat-sided bite-sized stems</td>
+              <td>220&deg;C</td>
+              <td>16–20 mins</td>
+              <td>Chili flakes &amp; grated lemon zest</td>
+            </tr>
+            <tr>
+              <td><strong>Butternut Squash</strong></td>
+              <td>2.5 cm uniform cubes</td>
+              <td>210&deg;C</td>
+              <td>28–35 mins</td>
+              <td>Crisp sage leaves &amp; brown butter</td>
+            </tr>
+            <tr>
+              <td><strong>Asparagus Spears</strong></td>
+              <td>Woody ends snapped off</td>
+              <td>220&deg;C</td>
+              <td>8–11 mins</td>
+              <td>Shaved Parmesan &amp; black pepper</td>
+            </tr>
+            <tr>
+              <td><strong>Brussels Sprouts</strong></td>
+              <td>Halved lengthwise, cut-side down</td>
+              <td>215&deg;C</td>
+              <td>22–26 mins</td>
+              <td>Splash of balsamic glaze &amp; walnuts</td>
+            </tr>
+            <tr>
+              <td><strong>Cherry Tomatoes</strong></td>
+              <td>Whole on the vine or halved</td>
+              <td>200&deg;C</td>
+              <td>12–15 mins</td>
+              <td>Fresh basil &amp; crusty bread</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="desserts">Simple Home Desserts Without Baking Anxiety</h2>
+      <p>
+        After preparing a savory main course, few home cooks want to spend another ninety minutes measuring layered sponges or tempering chocolate. Fortunately, some of the most satisfying European desserts rely on fruit, dairy, and simple pantry sugars rather than intricate pastry architecture.
+      </p>
+      <p>
+        Poaching peeled pears gently in spiced syrup with a strip of orange peel fills the house with warmth and tastes even better the following day. For berries, tossing sliced strawberries or raspberries with a spoonful of sugar and a squeeze of lime creates a glossy syrup in fifteen minutes that turns plain mascarpone or vanilla ice cream into a polished dessert. If you keep frozen all-butter puff pastry on hand, folding rustic edges over sliced apples or peaches gives you a crisp, caramelized galette with zero cake-tin stress. Remember one golden rule in sweet cooking too: a tiny pinch of flaky sea salt deepens chocolate, caramel, and cooked fruit without tasting salty.
+      </p>
+
+      <div class="resource-note">
+        <div class="resource-note-title">Further Reading &amp; Recipe Inspiration</div>
+        <p>
+          Bringing seasonal produce, light seafood cooking, fresh cold sauces, and effortless desserts into your weekly routine keeps home cooking rewarding without adding stress. For step-by-step dishes, seasonal menus, and practical kitchen inspiration, explore <a href="https://www.gordonramsayrecipe.co.uk/" target="_blank" rel="noopener">https://www.gordonramsayrecipe.co.uk/</a> whenever you plan your next meal.
+        </p>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 Seasonal Culinary Guide. All rights reserved.</div>
+      <nav class="footer-nav">
+        <a href="#top">Back to Top</a>
+        <a href="#seafood">Seafood</a>
+        <a href="#sauces">Sauces</a>
+        <a href="#vegetables">Vegetables</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
